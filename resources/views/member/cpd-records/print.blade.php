@@ -180,7 +180,7 @@
         <div>Signed by:</div>
         <img class="certificate__sign" src="{{ asset('assets/img/sign.png') }}" alt="Rong CHEN">
         <div>Rong CHEN</div>
-        <div>Group Director – China</div>
+        <div>Group Executive Director International</div>
         <div>Institute of Public Accountants Group</div>
     </div>
 
