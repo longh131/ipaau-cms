@@ -63,6 +63,8 @@ class CertificateLookupService
     }
 
     /**
+     * 按逗号拆分会员标签后做整词匹配，避免「AI财务管理师」误命中「财务管理师」。
+     *
      * @return array<int, string>
      */
     public function matchedProjectTags(mixed $memberTags): array
@@ -73,10 +75,20 @@ class CertificateLookupService
             return [];
         }
 
+        $memberTagSet = collect(preg_split('/[,，]/u', $haystack) ?: [])
+            ->map(fn (string $tag): string => trim($tag))
+            ->filter()
+            ->unique()
+            ->all();
+
+        if ($memberTagSet === []) {
+            return [];
+        }
+
         $matched = [];
 
         foreach (self::RECOGNIZED_PROJECT_TAGS as $tag) {
-            if (str_contains($haystack, $tag)) {
+            if (in_array($tag, $memberTagSet, true)) {
                 $matched[] = $tag;
             }
         }
