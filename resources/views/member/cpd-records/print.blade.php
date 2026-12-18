@@ -178,9 +178,9 @@
         <div class="certificate__issued">Issued by: China Office</div>
         <div>Issue date:{{ now()->format('Y-m-d') }}</div>
         <div>Signed by:</div>
-        <img class="certificate__sign" src="{{ asset('assets/img/sign.png') }}" alt="Rong CHEN">
-        <div>Rong CHEN</div>
-        <div>Group Executive Director International</div>
+        <img class="certificate__sign" src="{{ asset('assets/img/sign.png') }}" alt="Elaine Liu">
+        <div>Elaine Liu</div>
+        <div>IPA集团中国办公室总经理</div>
         <div>Institute of Public Accountants Group</div>
     </div>
 
