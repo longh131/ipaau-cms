@@ -49,7 +49,7 @@ function initNewsletterForm() {
         }
 
         if (feedback) {
-          feedback.textContent = payload.message || '提交成功，感谢您的订阅。';
+          feedback.textContent = payload.message || '提交成功！';
           feedback.classList.remove('hidden');
           feedback.classList.remove('bg-red-50', 'text-red-700', 'border', 'border-red-200');
           feedback.classList.add('bg-green-50', 'text-green-800', 'border', 'border-green-200');

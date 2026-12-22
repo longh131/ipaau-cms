@@ -17,7 +17,7 @@ class NewsletterSubscriptionController extends Controller
         $this->newsletterSubscriptionService->subscribe($request->validated());
 
         return response()->json([
-            'message' => '提交成功，感谢您的订阅。',
+            'message' => '提交成功！',
         ]);
     }
 }
