@@ -1,6 +1,5 @@
 @php
     $item = $item ?? [];
-    $isHidden = $isHidden ?? false;
     $title = trim((string) ($item['title'] ?? ''));
     $summary = trim((string) ($item['summary'] ?? ''));
     $icon = trim((string) ($item['icon'] ?? ''));
@@ -10,12 +9,7 @@
     $hasLink = filled($url) && filled($linkTitle);
 @endphp
 
-<div
-    @class([
-        'cms-news-list-icon-item relative w-full rounded-lg p-8 flex flex-col items-start overflow-hidden gap-4',
-        'cms-news-list-curated__item--hidden' => $isHidden,
-    ])
->
+<div class="cms-news-list-icon-item relative w-full rounded-lg p-8 flex flex-col items-start overflow-hidden gap-4">
     @if(filled($icon))
         <div class="cms-news-list-icon-item__icon relative text-left">
             <img

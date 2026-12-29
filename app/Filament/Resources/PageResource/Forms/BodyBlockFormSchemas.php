@@ -593,7 +593,7 @@ class BodyBlockFormSchemas
                 ->columnSpanFull(),
             Forms\Components\Repeater::make('items')
                 ->label('新闻列表')
-                ->helperText('前台默认显示 3 条，其余通过「查看更多」展开；每行 3 个卡片')
+                ->helperText('前台显示全部条目；每行 3 个卡片')
                 ->schema([
                     Forms\Components\TextInput::make('title')
                         ->label('新闻标题')
@@ -650,7 +650,7 @@ class BodyBlockFormSchemas
                 ->columnSpanFull(),
             Forms\Components\Repeater::make('items')
                 ->label('列表条目')
-                ->helperText('前台默认显示 4 条（2 列 × 2 行），其余通过「查看更多」展开；样式参考会员权益页 cardListCurated')
+                ->helperText('前台显示全部条目；样式参考会员权益页 cardListCurated')
                 ->schema([
                     ImageUpload::make(
                         'icon',
@@ -930,7 +930,7 @@ class BodyBlockFormSchemas
                 ->columnSpanFull(),
             Forms\Components\Repeater::make('items')
                 ->label('卡片')
-                ->helperText('前台默认显示 3 条，其余通过「查看更多」展开；每行 3 个卡片')
+                ->helperText('前台显示全部条目；每行 3 个卡片')
                 ->schema([
                     Forms\Components\TextInput::make('title')
                         ->label('标题')
@@ -1033,7 +1033,7 @@ class BodyBlockFormSchemas
                 ->columnSpanFull(),
             Forms\Components\Repeater::make('items')
                 ->label('新闻列表')
-                ->helperText('前台默认显示 3 条，其余通过「查看更多」展开；每行 3 个卡片')
+                ->helperText('前台显示全部条目；每行 3 个卡片')
                 ->schema([
                     Forms\Components\TextInput::make('tagline')
                         ->label('小标题')
